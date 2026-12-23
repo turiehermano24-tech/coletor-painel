@@ -1,1 +1,4 @@
-{  "fontes": ["https://exemplo.com/feed.json"],  "intervalo_horas": 24}
+{
+  "fontes": ["https://exemplo.com/feed.json"],
+  "intervalo_horas": 24
+}
